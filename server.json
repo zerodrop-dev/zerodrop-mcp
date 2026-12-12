@@ -3,12 +3,18 @@
   "name": "dev.zerodrop/zerodrop-mcp",
   "title": "ZeroDrop",
   "description": "Disposable email inboxes for AI agents — OTPs and magic links auto-extracted. No signup to try.",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "repository": {
     "url": "https://github.com/zerodrop-dev/zerodrop-mcp",
     "source": "github"
   },
   "websiteUrl": "https://zerodrop.dev",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://zerodrop.dev/mcp"
+    }
+  ],
   "packages": [
     {
       "registryType": "npm",
